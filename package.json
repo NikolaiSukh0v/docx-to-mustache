@@ -1,0 +1,36 @@
+{
+  "name": "docx-to-mustache",
+  "version": "1.0.0",
+  "description": "Converts .docx and .xlsx documents into Mustache templates that follow the UnityBase (UB) report conventions",
+  "keywords": [
+    "docx",
+    "xlsx",
+    "mustache",
+    "template",
+    "unitybase",
+    "ooxml",
+    "report"
+  ],
+  "license": "MIT",
+  "main": "src/index.js",
+  "bin": {
+    "docx2mustache": "bin/docx2mustache.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "fixtures": "node support/make-fixtures.js",
+    "pretest": "npm run fixtures",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "mustache": "4.2.0"
+  }
+}
